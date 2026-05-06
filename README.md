@@ -1,6 +1,6 @@
 ### 👋 Hi there, I'm Papon Banik
 
--  I’m currently working as a **Frontend Developer**
+-  I’m currently working as a **Frontend Developer [React, Next JS]**
 -  I’m learning **Express.js & Backend Development**
 -  I’m looking to collaborate on **Open Source & Real-world Projects**
 -  Job status  **open to work**
